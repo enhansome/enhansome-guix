@@ -44,9 +44,9 @@
 
 ## Tools
 
-* [guix-install](https://github.com/franzos/guix-install) ⭐ 16 | 🐛 2 | 🌐 Rust | 📅 2026-11-26 - Guix System installer: libre, nonguix, panther, or enterprise.
-* [guix-rs](https://github.com/franzos/guix-rs) ⭐ 8 | 🐛 1 | 🌐 Rust | 📅 2026-11-23 - Unofficial GUI for day-to-day Guix usage.
+* [guix-install](https://github.com/franzos/guix-install) ⭐ 15 | 🐛 2 | 🌐 Rust | 📅 2026-11-26 - Guix System installer: libre, nonguix, panther, or enterprise.
 * [esquema](https://github.com/cristiancmoises/esquema) ⭐ 8 | 🐛 0 | 🌐 C | 📅 2026-09-09 - Rootless, daemon-free container runtime written in Scheme, integrating with Guix and Shepherd.
+* [guix-rs](https://github.com/franzos/guix-rs) ⭐ 7 | 🐛 1 | 🌐 Rust | 📅 2026-11-23 - Unofficial GUI for day-to-day Guix usage.
 * [Guix Packager](https://guix-hpc.gitlabpages.inria.fr/guix-packager/) - Write a package definition in a breeze.
 * [System Config Generator](https://www.pantherx.org/configs/) - Config generator for PantherX OS (similar to Guix).
 * [Guix Data Service](https://data.guix.gnu.org/) - Query packages, derivations and lint warnings for any revision of Guix.
@@ -62,7 +62,7 @@
 * [guix-tailscale](https://github.com/umanwizard/guix-tailscale) ⭐ 16 | 🐛 3 | 🌐 Scheme | 📅 2026-09-18 - Provides tailscale, tailscaled, and tailscale-service-type.
 * [guix-cran](https://github.com/guix-science/guix-cran) ⭐ 12 | 🐛 0 | 🌐 Scheme | 📅 2026-11-11 - All R packages not available in Guix yet.
 * [gundroid](https://github.com/shegeley/gundroid) ⭐ 11 | 🐛 2 | 🌐 Scheme | 📅 2026-08-24 - Android tools packages.
-* [ROCKTAKEY/roquix](https://github.com/ROCKTAKEY/roquix) ⭐ 9 | 🐛 9 | 🌐 Scheme | 📅 2026-11-28 - Roquix Guix channel.
+* [ROCKTAKEY/roquix](https://github.com/ROCKTAKEY/roquix) ⭐ 9 | 🐛 8 | 🌐 Scheme | 📅 2026-11-29 - Roquix Guix channel.
 * [guix-cn](https://github.com/guixcn/guix-channel) ⭐ 8 | 🐛 1 | 🌐 Scheme | 📅 2025-10-11 - Channel of the Guix China community.
 * [emacs-master](https://github.com/gs-101/emacs-master) ⭐ 6 | 🐛 0 | 🌐 Emacs Lisp | 📅 2026-11-02 - The latest Emacs from the master branch.
 * [guix-telegram-desktop](https://github.com/johnlepikhin/guix-telegram-desktop) ⭐ 6 | 🐛 1 | 🌐 Scheme | 📅 2026-11-13 - Latest version of telegram-desktop.
@@ -147,7 +147,7 @@ When you're stuck, it's super helpful to see what others are doing.
 
 * [podiki/dot.me](https://github.com/podiki/dot.me/tree/master/guix/.config/guix) ⭐ 55 | 🐛 0 | 🌐 Scheme | 📅 2026-11-13 - Guix configuration in literate dotfiles, tangled from Org and linked with GNU Stow.
 * [hiecaq/guix-config](https://github.com/hiecaq/guix-config) ⭐ 41 | 🐛 0 | 📅 2026-11-15 - Literate Org configuration covering system, home and channels.
-* [aurtzy/guix-config](https://github.com/aurtzy/guix-config) ⭐ 21 | 🐛 0 | 🌐 Scheme | 📅 2026-10-02 - System and home configuration modularized with "mods", an extension to Guix records.
+* [aurtzy/guix-config](https://github.com/aurtzy/guix-config) ⭐ 21 | 🐛 0 | 🌐 Scheme | 📅 2026-11-29 - System and home configuration modularized with "mods", an extension to Guix records.
 * [franzos/dotfiles](https://github.com/franzos/dotfiles) ⭐ 9 | 🐛 0 | 🌐 Scheme | 📅 2026-08-26 - Two-host Guix System configuration with a shared module and system hardening.
 * [aartaka/guix-config](https://github.com/aartaka/guix-config) ⭐ 8 | 🐛 1 | 🌐 Scheme | 📅 2024-10-24 - System configuration and a large development manifest.
 * [tyreunom/system-configuration](https://framagit.org/tyreunom/system-configuration) - Personal system configuration.
@@ -195,4 +195,4 @@ Unmaintained and archived entries, still useful as references, are listed in [un
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._

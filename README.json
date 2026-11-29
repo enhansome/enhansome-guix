@@ -19,7 +19,7 @@
             "open_issues": 2,
             "owner": "franzos",
             "repo": "guix-install",
-            "stars": 16,
+            "stars": 15,
             "topics": [
               "guix",
               "guix-configuration",
@@ -27,32 +27,6 @@
               "linux",
               "nonguix",
               "panther"
-            ]
-          },
-          "first_seen": "2026-08-28T18:36:49.323Z"
-        },
-        {
-          "node_type": "item",
-          "title": "guix-rs",
-          "description": "Unofficial GUI for day-to-day Guix usage.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": " The unofficial, missing GUI for day-to-day Guix usage (+ rust library) — search, install, upgrade, and (with polkit) pull and reconfigure the system. ",
-            "homepage": "https://gofranz.com/software/guix-rs/",
-            "id": 1241339550,
-            "language": "Rust",
-            "license": "GPL-3.0",
-            "last_commit": "2026-11-23T08:46:01Z",
-            "open_issues": 1,
-            "owner": "franzos",
-            "repo": "guix-rs",
-            "stars": 8,
-            "topics": [
-              "guix",
-              "guixsd",
-              "packages",
-              "packages-manager"
             ]
           },
           "first_seen": "2026-08-28T18:36:49.323Z"
@@ -75,6 +49,32 @@
             "repo": "esquema",
             "stars": 8,
             "topics": []
+          },
+          "first_seen": "2026-08-28T18:36:49.323Z"
+        },
+        {
+          "node_type": "item",
+          "title": "guix-rs",
+          "description": "Unofficial GUI for day-to-day Guix usage.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": " The unofficial, missing GUI for day-to-day Guix usage (+ rust library) — search, install, upgrade, and (with polkit) pull and reconfigure the system. ",
+            "homepage": "https://gofranz.com/software/guix-rs/",
+            "id": 1241339550,
+            "language": "Rust",
+            "license": "GPL-3.0",
+            "last_commit": "2026-11-23T08:46:01Z",
+            "open_issues": 1,
+            "owner": "franzos",
+            "repo": "guix-rs",
+            "stars": 7,
+            "topics": [
+              "guix",
+              "guixsd",
+              "packages",
+              "packages-manager"
+            ]
           },
           "first_seen": "2026-08-28T18:36:49.323Z"
         }
@@ -273,8 +273,8 @@
             "id": 481501653,
             "language": "Scheme",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-28T11:17:03Z",
-            "open_issues": 9,
+            "last_commit": "2026-11-29T05:45:55Z",
+            "open_issues": 8,
             "owner": "ROCKTAKEY",
             "repo": "roquix",
             "stars": 9,
@@ -555,7 +555,7 @@
             "id": 657887337,
             "language": "Scheme",
             "license": "GPL-3.0",
-            "last_commit": "2026-10-02T17:10:26Z",
+            "last_commit": "2026-11-29T05:14:00Z",
             "open_issues": 0,
             "owner": "aurtzy",
             "repo": "guix-config",
@@ -680,7 +680,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T15:25:23.953Z",
+    "last_updated": "2026-11-29T15:27:17.802Z",
     "original_repository_info": {
       "archived": false,
       "description": "Docs, Channels, example configs and more - Guix is Awesome",

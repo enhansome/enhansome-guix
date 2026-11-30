@@ -16,10 +16,10 @@
             "language": "Rust",
             "license": "GPL-3.0",
             "last_commit": "2026-11-26T14:31:29Z",
-            "open_issues": 2,
+            "open_issues": 1,
             "owner": "franzos",
             "repo": "guix-install",
-            "stars": 15,
+            "stars": 16,
             "topics": [
               "guix",
               "guix-configuration",
@@ -273,8 +273,8 @@
             "id": 481501653,
             "language": "Scheme",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-29T05:45:55Z",
-            "open_issues": 8,
+            "last_commit": "2026-11-30T18:26:15Z",
+            "open_issues": 9,
             "owner": "ROCKTAKEY",
             "repo": "roquix",
             "stars": 9,
@@ -639,7 +639,7 @@
             "id": 209222193,
             "language": "JavaScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-23T12:39:47Z",
+            "last_commit": "2026-11-30T15:59:15Z",
             "open_issues": 5,
             "owner": "metacall",
             "repo": "guix",
@@ -680,7 +680,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T15:27:17.802Z",
+    "last_updated": "2026-11-30T18:59:40.247Z",
     "original_repository_info": {
       "archived": false,
       "description": "Docs, Channels, example configs and more - Guix is Awesome",
